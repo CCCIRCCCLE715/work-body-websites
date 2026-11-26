@@ -363,7 +363,9 @@ export function initPortrait() {
 
     let flyPos = [1.4, 0], visible = true;
     new IntersectionObserver(es => { visible = es[0].isIntersecting; }, {threshold: 0}).observe(canvas);
-    new ResizeObserver(() => { const r = Math.min(devicePixelRatio || 1, 2), b = canvas.getBoundingClientRect(); canvas.width = b.width * r; canvas.height = b.height * r; gl.viewport(0, 0, canvas.width, canvas.height); }).observe(canvas);
+    // Resizing clears the drawing buffer. Defer it until we can redraw in the same frame.
+    let resizePending = true;
+    new ResizeObserver(() => { resizePending = true; }).observe(canvas);
 
     // ---- frame ----
     function frame(now) {
@@ -460,6 +462,16 @@ export function initPortrait() {
       }
       gl.bindBuffer(gl.ARRAY_BUFFER, dynBuf); gl.bufferSubData(gl.ARRAY_BUFFER, 0, dyn);
 
+      if (resizePending) {
+        resizePending = false;
+        const r = Math.min(devicePixelRatio || 1, 2), b = canvas.getBoundingClientRect();
+        const width = Math.floor(b.width * r), height = Math.floor(b.height * r);
+        if (width > 0 && height > 0 && (canvas.width !== width || canvas.height !== height)) {
+          if (canvas.width !== width) canvas.width = width;
+          if (canvas.height !== height) canvas.height = height;
+          gl.viewport(0, 0, canvas.width, canvas.height);
+        }
+      }
       gl.clear(gl.COLOR_BUFFER_BIT);
       gl.activeTexture(gl.TEXTURE0); gl.bindTexture(gl.TEXTURE_2D, tex[faceA] || tex.rest);
       gl.activeTexture(gl.TEXTURE1); gl.bindTexture(gl.TEXTURE_2D, tex[faceB] || tex.rest);

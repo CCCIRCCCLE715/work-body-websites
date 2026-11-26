@@ -7,7 +7,7 @@
     "dev": "vite --host 127.0.0.1 --port 4320",
     "build": "tsc -b && vite build",
     "preview": "vite preview --host 127.0.0.1 --port 4320",
-    "test": "node tests/portrait-regression.mjs"
+    "test": "node tests/portrait-regression.mjs && node tests/portrait-resize.mjs"
   },
   "dependencies": {
     "react": "^18.3.1",
