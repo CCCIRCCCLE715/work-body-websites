@@ -11,9 +11,15 @@
 | 弹性大头作品集 | 捏脸、表情变化、鼠标跟随 | [sites/elastic-head](sites/elastic-head) | [打开网站](https://huangbai-portfolio.vercel.app/) |
 | 月球太空舱 | 连续开门、三段空间、滚动视频 | [sites/lunar-parallax](sites/lunar-parallax) | 可按下方说明本地运行 |
 | FS50P 手表 | 活动表链、机芯拆解、三维滚动 | [sites/fs50p-watch](sites/fs50p-watch) | [打开网站](https://fs50p-watch-experience.vercel.app/) |
-| NovaAI Lab | 白色线缆、滚动形变、章节切换 | 源码尚未找到 | [打开网站](https://novaai-deconstruction-scroll.vercel.app/) |
+| NovaAI Lab | 白色线缆、滚动形变、章节切换 | [发布版本归档](sites/novaai-published) | [打开网站](https://novaai-deconstruction-scroll.vercel.app/) |
+| 奶油手帐 | 交互作品集 | [sites/cream-portfolio](sites/cream-portfolio) | [打开网站](https://huangbai-cream-portfolio.vercel.app/) |
+| 立体书架 | 交互作品集 | [sites/vhs-shelf](sites/vhs-shelf) | [打开网站](https://vasari-vhs-shelf.vercel.app/) |
+| 赛车头盔作品集 | 交互作品集 | [sites/racer-portfolio](sites/racer-portfolio) | [打开网站](https://huangbai-racer.vercel.app/) |
+| 工牌作品集 | 交互作品集 | [sites/laptop-portfolio](sites/laptop-portfolio) | [打开网站](https://huangbai-laptop-portfolio.vercel.app/) |
+| Huang Bai 字母动效 | 交互作品集 | [sites/type-motion](sites/type-motion) | [打开网站](https://huangbai-type-motion.vercel.app/) |
+| 眼睛跟随鼠标 | 2K 头像转动、鼠标跟随 | [sites/skyranger](sites/skyranger) | [打开网站](https://huangbai-skyranger.lzy15217557446.chatgpt.site/?v=8) |
 
-当前收录五个完整源码项目和一个线上案例入口。NovaAI 尚未收录源码；月球网站尚未确认线上地址。小星球源码包含 2026-11-18 的走近、换装与居中弹出大卡片交互，线上版本尚未包含这些更新。
+2026-11-27 新增奶油手帐、立体书架、赛车头盔、工牌作品集和字母动效五个源码项目。NovaAI 已保存可运行的线上发布版本，原始工程仍未找到；月球网站尚未确认线上地址。小星球源码包含 2026-11-18 的走近、换装与居中弹出大卡片交互，线上版本尚未包含这些更新。
 
 [其他历史案例](docs/previous-websites.md)保留各项目的原仓库入口。[案例清单](docs/catalog.json)记录目录、线上地址和源码状态，供脚本或 AI 读取。
 
