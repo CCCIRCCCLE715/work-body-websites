@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-19T15:21:22.359665+08:00",
+  "updatedAt": "2026-11-27",
   "sites": [
     {
       "id": "wardrobe",
@@ -49,9 +49,58 @@
       "id": "novaai",
       "title": "NovaAI Lab",
       "description": "白色线缆、滚动形变与章节切换",
-      "directory": null,
+      "directory": "sites/novaai-published",
       "liveUrl": "https://novaai-deconstruction-scroll.vercel.app/",
-      "sourceStatus": "not-located"
+      "sourceStatus": "published-archive",
+      "note": "线上发布版本归档，可运行；原始 Next.js 工程未找到。"
+    },
+    {
+      "id": "cream-portfolio",
+      "title": "奶油手帐",
+      "description": "贴纸拖动与手帐布局",
+      "directory": "sites/cream-portfolio",
+      "liveUrl": "https://huangbai-cream-portfolio.vercel.app/",
+      "sourceStatus": "included"
+    },
+    {
+      "id": "vhs-shelf",
+      "title": "立体书架",
+      "description": "VHS 立体书架与封面切换",
+      "directory": "sites/vhs-shelf",
+      "liveUrl": "https://vasari-vhs-shelf.vercel.app/",
+      "sourceStatus": "included"
+    },
+    {
+      "id": "racer-portfolio",
+      "title": "赛车头盔作品集",
+      "description": "鼠标轨迹与人物切换",
+      "directory": "sites/racer-portfolio",
+      "liveUrl": "https://huangbai-racer.vercel.app/",
+      "sourceStatus": "included"
+    },
+    {
+      "id": "laptop-portfolio",
+      "title": "工牌作品集",
+      "description": "工牌拖动、镜头推进与视频作品切换",
+      "directory": "sites/laptop-portfolio",
+      "liveUrl": "https://huangbai-laptop-portfolio.vercel.app/",
+      "sourceStatus": "included"
+    },
+    {
+      "id": "type-motion",
+      "title": "Huang Bai 字母动效",
+      "description": "头像贴纸、加载环与六种字母交互",
+      "directory": "sites/type-motion",
+      "liveUrl": "https://huangbai-type-motion.vercel.app/",
+      "sourceStatus": "included"
+    },
+    {
+      "id": "skyranger",
+      "title": "眼睛跟随鼠标",
+      "description": "2K 头像转动与鼠标跟随",
+      "directory": "sites/skyranger",
+      "liveUrl": "https://huangbai-skyranger.lzy15217557446.chatgpt.site/?v=8",
+      "sourceStatus": "included"
     }
   ]
 }
